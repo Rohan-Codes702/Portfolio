@@ -118,7 +118,26 @@ export const SKILLS_GROUPS = [
     skills: ["DSA", "OOP", "DBMS"],
   },
 ];
-
+// =============================================================================
+// ACHIEVEMENTS
+// =============================================================================
+export const ACHIEVEMENTS = [
+  {
+    title: "500+ LeetCode Problems Solved",
+    detail: "Solved 500+ Data Structures and Algorithms problems on LeetCode.",
+    icon: "leetcode",
+  },
+  {
+    title: "200-Day Coding Streak",
+    detail: "Maintained a consistent 200-day coding practice streak.",
+    icon: "trophy",
+  },
+  {
+    title: "10+ Full-Stack Applications",
+    detail: "Built and worked on 10+ full-stack web applications.",
+    icon: "medal",
+  },
+];
 // =============================================================================
 // EXPERIENCE
 // =============================================================================
