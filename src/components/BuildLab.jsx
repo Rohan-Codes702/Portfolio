@@ -98,7 +98,7 @@ function FeaturedProject({ project, onOpen }) {
 <div className="ai-viz">
   <div className="xray-frame">
     <img
-      src="/public/dental-xray.jpg"
+      src="/dental-xray.jpg"
       alt="Dental panoramic X-ray"
       className="xray-image"
     />
